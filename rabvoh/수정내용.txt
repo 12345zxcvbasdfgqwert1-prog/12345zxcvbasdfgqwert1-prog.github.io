@@ -1,0 +1,52 @@
+﻿LABO·H 수정내용 - 2026-10-30
+수정 파일: 최지우/rabvoh/index.html
+백업 파일: index_수정전.html
+참고 시안: ../라보에이치/수정시안.png
+
+1. 없는 로고 이미지 경로를 수정하고 새로 생성한 LABO·H 로고 연결.
+2. 히어로를 2172x724 이미지로 교체. 기존 900px 강제 확대 제거.
+   히어로 문구는 HTML로 작성하여 이미지 속 글자의 화질 저하 방지.
+3. big4 리뷰 이미지 5장을 1254x1254 제품 연출 사진으로 새로 생성.
+   이미지에 잘려 있던 설명과 옆 사진 제거. 제품 전체가 보이도록 contain 적용.
+   생성 사진 및 리뷰 문구는 실습용 예시임을 표시.
+4. 베스트 상품 4열 2줄, 리뷰 5열, 카테고리 6열로 크기와 간격 정리.
+5. 브랜드 소개와 안내 카드 3개, 푸터 문구 수정.
+6. 구글 폰트와 폰트어썸 연결. 모바일 배치와 글자 크기 조정.
+7. 기존 이미지와 최지우/index.html은 유지.
+
+현재 index.html 줄 번호 (이후 코드 편집 시 변경될 수 있음)
+[줄 14] .logo { width: 150px; }
+[줄 19] .hero > img { width: 100%; height: auto; aspect-ratio: 3 / 1; object-fit: cover; }
+[줄 20] .hero-copy { position: absolute; left: 6%; top: 24%; width: 57%; color: #064631; }
+[줄 21] .hero-copy h1 { font-size: 42px; letter-spacing: -2px; line-height: 1.35; margin-bottom: 24px; }
+[줄 23] .wrap, .big { width: 92%; max-width: 1240px; margin: 0 auto; }
+[줄 26] .big { display: flex; gap: 30px; justify-content: space-between; padding: 32px 0; }
+[줄 30] .big2 { display: flex; flex-wrap: wrap; gap: 20px 2%; }
+[줄 32] .box2 img { aspect-ratio: 1; object-fit: contain; border: 1px solid #e6e6e6; border-radius: 9px; background: #fff; }
+[줄 33] .main { display: flex; align-items: center; gap: 5%; padding: 34px 0; }
+[줄 37] .main_text h2 { font-size: 26px; line-height: 1.4; margin-bottom: 18px; color: #124b39; }
+[줄 39] .big3 { display: flex; gap: 24px; }
+[줄 47] .big4 { display: flex; gap: 18px; }
+[줄 49] .box4 img { aspect-ratio: 1; object-fit: contain; border-radius: 10px; background: #f5f6f4; }
+[줄 58] @media (max-width: 760px) {
+[줄 60] .logo { width: 120px; }
+[줄 62] .hero > img { aspect-ratio: 3 / 1; object-fit: contain; }
+[줄 63] .hero-copy { position: static; width: 100%; padding: 24px 5%; }
+[줄 64] .hero-copy h1 { font-size: 28px; letter-spacing: -1px; margin-bottom: 12px; }
+[줄 68] .big { flex-wrap: wrap; gap: 18px 4%; padding: 22px 0; }
+[줄 71] .big2 { gap: 16px 4%; }
+[줄 73] .main { flex-direction: column; gap: 22px; }
+[줄 75] .main_text h2 { font-size: 24px; }
+[줄 77] .big3 { flex-direction: column; gap: 14px; }
+[줄 79] .big4 { flex-wrap: wrap; gap: 24px 4%; }
+[줄 85] <header>
+[줄 90] <section class="hero" id="top">
+[줄 117] <section class="sec2 wrap" id="best">
+[줄 148] <section class="main wrap" id="story">
+[줄 155] <section class="sec3 wrap" id="benefits"><div class="big3">
+[줄 160] <section class="sec4 wrap" id="review"><h2>베스트 리뷰</h2><p class="review-note">실습용으로 제작한 이미지와 리뷰 예시입니다.</p><div class="big4"><div class="box4"><img src="img/review-1.png" alt="산뜻한 데일리 루틴 제품 연출 사진"><div class="stars" aria-label="별점 5점"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i></div><h3>산뜻한 데일리 루틴</h3><p>매일의 케어를 담은 리뷰 예시</p></div><div class="box4"><img src="img/review-2.png" alt="욕실에 두고 매일 써요 제품 연출 사진"><div class="stars" aria-label="별점 5점"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i></div><h3>욕실에 두고 매일 써요</h3><p>매일의 케어를 담은 리뷰 예시</p></div><div class="box4"><img src="img/review-3.png" alt="함께 쓰는 헤어 케어 제품 연출 사진"><div class="stars" aria-label="별점 5점"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i></div><h3>함께 쓰는 헤어 케어</h3><p>매일의 케어를 담은 리뷰 예시</p></div><div class="box4"><img src="img/review-4.png" alt="두피부터 꼼꼼하게 제품 연출 사진"><div class="stars" aria-label="별점 5점"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i></div><h3>두피부터 꼼꼼하게</h3><p>매일의 케어를 담은 리뷰 예시</p></div><div class="box4"><img src="img/review-5.png" alt="온 가족의 샴푸 루틴 제품 연출 사진"><div class="stars" aria-label="별점 5점"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i></div><h3>온 가족의 샴푸 루틴</h3><p>매일의 케어를 담은 리뷰 예시</p></div></div></section>
+[줄 161] <footer><div class="fwrap"><h3>LABO·H</h3><div class="footer-links"><a href="#story">브랜드 소개</a><a href="#best">상품 안내</a><a href="#benefits">이용 안내</a><a href="#review">리뷰 보기</a></div><p>건강한 두피를 위한 매일의 습관</p><p>본 페이지는 웹디자인 실습용이며, 실제 판매 및 구매 기능은 제공하지 않습니다.</p></div></footer>
+
+검증: 이미지 경로 누락 0개, 이미지 22개, 상품 8개, 리뷰 5개.
+주요 HTML 태그 여닫기 개수 일치, Grid/inline-block/인라인 스타일 없음.
+생성 이미지 개별 시각 확인 완료. 브라우저에서 페이지 전체 렌더링 확인은 미실시.
