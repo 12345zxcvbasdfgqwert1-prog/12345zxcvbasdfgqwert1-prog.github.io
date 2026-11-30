@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .project-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin: 24px 0 8px;
+    }
+
+    .project-tabs button {
+      padding: 9px 16px;
+      border: 1px solid #c9d1c5;
+      border-radius: 24px;
+      background: #fff;
+      color: #374334;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .project-tabs button[aria-pressed="true"] {
+      border-color: #40583b;
+      background: #40583b;
+      color: #fff;
+    }
+
+    #project-gallery {
+      justify-content: flex-start;
+      align-items: flex-start;
+      padding: 20px 0;
+    }
+  </style>
+  <link rel="icon" href="img/favicon.png" type="image/png">
+</head>
+
+<body>
+  <main id="home">
+    <canvas id="hero-particles" aria-hidden="true"></canvas>
+    <header>
+      <div class="head">
+        <div class="logo"><a href="#home">PORTFOLIO</a></div>
+        <nav>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#works">Projects</a></li>
+            <li><a href="#contact-wrap">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <div class="hero-profile">
+      <div class="profile-text">
+        <h1>
+          <span>안녕하세요.</span><br>
+          디자인과 영상으로 이야기를 전하는<br>
+          디자이너 <strong>최지우</strong>입니다.
+        </h1>
+        <p>
+          아이디어를 그래픽과 영상으로 표현하는 디자이너입니다.<br>브랜드의 개성을 담은 이미지와 리듬감 있는 영상으로<br>기억에 남는 콘텐츠를 만듭니다.
+        </p>
+        <div class="skills">
+          <span class="skill-badge">Motion Graphics</span>
+          <span class="skill-badge">Web Design</span>
+          <span class="skill-badge">Video Editing</span>
+        </div>
+      </div>
+      <div class="profile-image-wrap">
+        <div class="profile-frame">
+          <img src="img/profile.jpg" alt="20대 동양인 가상 디자이너 프로필" class="profile-img">
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section id="about">
+    <div class="about-inner">
+      <div class="about-left">
+        <h2 class="about-title">About Me</h2>
+        <figure class="about-visual">
+          <img src="img/about-creative.jpg" alt="그래픽과 영상 편집 작업을 준비하는 디자이너의 작업 공간" width="1440" height="600" loading="lazy">
+          <figcaption>GRAPHIC DESIGN · MOTION · VISUAL THINKING</figcaption>
+        </figure>
+        <h3>좋은 아이디어에<br>디자인과 움직임을 더합니다.</h3>
+        <p>
+          안녕하세요. 그래픽 디자인과 영상 콘텐츠를 만드는 가상의 디자이너 최지우입니다. 포스터와 브랜드 이미지를 기획하고 영상 편집과 모션그래픽으로 표현의 범위를 넓혀가고 있습니다.</p>
+        <p>
+          전달할 메시지와 보는 사람을 먼저 생각합니다. 색과 타이포그래피, 장면의 흐름을 세심하게 조율하며 명확하고 기억에 남는 콘텐츠를 만드는 것이 목표입니다.</p>
+      </div>
+      <div class="about-right">
+        <div class="history-block">
+          <h4>Experience & Education</h4>
+          <ul>
+            <li><strong>2026.05.26 ~ 2026.12.01 영진직업전문학교</strong>
+
+(멀티미디어)생성형 AI를 활용한 디지털 영상 편집(프리미어 애프터이펙트) 및 콘텐츠 제작 수료</li>
+        <div class="skill-block">
+          <h4>Skills</h4>
+          <div class="skill-tags">
+            <span>Photoshop</span>
+            <span>Illustrator</span>
+            <span>Premiere Pro</span>
+            <span>After Effects</span>
+            <span>Figma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <h2 class="title">Projects</h2>
+    <div class="project-tabs" role="group" aria-label="Project categories">
+      <button type="button" aria-controls="project-gallery" data-category="all" aria-pressed="true">All</button>
+      <button type="button" aria-controls="project-gallery" data-category="design" aria-pressed="false">Design</button>
+      <button type="button" aria-controls="project-gallery" data-category="video" aria-pressed="false">Video</button>
+      <button type="button" aria-controls="project-gallery" data-category="web" aria-pressed="false">Web</button>
+      <button type="button" aria-controls="project-gallery" data-category="uiux" aria-pressed="false">UI/UX</button>
+    </div>
+    <div class="gallery" id="project-gallery">
+      <div class="box" data-category="design" onclick="openModal('project1')">
+        <div class="thumb-wrap">
+          <img src="img/thumb-poster.png" alt="Poster Design" class="thumbnail">
+          <div class="hover-text">VIEW</div>
+        </div>
+        <p>Poster Design</p>
+      </div>
+      <div class="box" data-category="design" onclick="openModal('project2')">
+        <div class="thumb-wrap">
+          <img src="img/thumb-cardnews.png" alt="Card News Design" class="thumbnail">
+          <div class="hover-text">VIEW</div>
+        </div>
+        <p>Card News Design</p>
+      </div>
+      <div class="box" data-category="design" onclick="openModal('project3')">
+        <div class="thumb-wrap">
+          <img src="img/page.png" alt="SNS Banner Design" class="thumbnail">
+          <div class="hover-text">VIEW</div>
+        </div>
+        <p>SNS Banner Design</p>
+      </div>
+      <div class="box" data-category="design" onclick="openModal('project4')">
+        <div class="thumb-wrap">
+          <img src="img/thumb-sns.png" alt="Detail Page Design" class="thumbnail">
+          <div class="hover-text">VIEW</div>
+        </div>
+        <p>Detail Page Design</p>
+      </div>
+      <div class="box" data-category="video" onclick="openModal('project5')">
+        <div class="thumb-wrap">
+          <img src="img/video.png" alt="Video Editing" class="thumbnail">
+          <div class="hover-text">VIEW</div>
+        </div>
+        <p>Video Editing</p>
+      </div>
+      <div class="box" data-category="video" onclick="openModal('project6')">
+        <div class="thumb-wrap">
+          <img src="img/thumb-motion.png" alt="Motion Graphics" class="thumbnail">
+          <div class="hover-text">VIEW</div>
+        </div>
+        <p>Motion Graphics</p>
+      </div>
+      <div class="box" data-category="web" onclick="openModal('project7')">
+        <div class="thumb-wrap">
+          <img src="img/web.jpg" alt="SPACE STUDIO 웹사이트 디자인" class="thumbnail">
+          <div class="hover-text">VIEW</div>
+        </div>
+        <p>Website Renewal</p>
+      </div>
+      <div class="box" data-category="uiux" onclick="openModal('project8')">
+        <div class="thumb-wrap">
+          <img src="img/thumb-app.png" alt="UI/UX App Design" class="thumbnail">
+          <div class="hover-text">VIEW</div>
+        </div>
+        <p>UI/UX App Design</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact-wrap">
+    <div class="contact-inner">
+      <div class="contact-left">
+        <h2 class="contact-title">CONTACT ME</h2>
+        <h3>함께 만들고 싶은 이야기,<br>편하게 들려주세요.</h3>
+        <p>그래픽 디자인, 영상 편집, 모션그래픽 작업을 함께하고 싶습니다. 아래 연락처는 포트폴리오 시연용 가상 정보입니다.</p>
+      </div>
+      <div class="contact-right">
+        <a href="mailto:haneul.design@example.com" class="contact-box">
+          <span class="label">Email</span>
+          <span class="info">haneul.design@example.com</span>
+        </a>
+        <a href="tel:010-0000-0000" class="contact-box">
+          <span class="label">Phone</span>
+          <span class="info">010-0000-0000</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <p>© 2026 최지우 · 가상 포트폴리오</p>
+    <p class="attr">Favicon icon by <a href="">Pixel perfect - Flaticon</a></p>
+  </footer>
+
+  <div id="modal" class="modal" onclick="closeModalOnOutside(event)">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <button id="backToTop" title="Go to top">↑</button>
+  <script src="modal.js"></script>
+  <script src="about.js"></script>
+  <script src="hero.js"></script>
+  <script>
+    const projectTabs = document.querySelectorAll('.project-tabs button');
+    const projectCards = document.querySelectorAll('#project-gallery .box');
+
+    projectTabs.forEach(function (button) {
+      button.addEventListener('click', function () {
+        const selectedCategory = button.dataset.category;
+        projectTabs.forEach(function (tab) {
+          tab.setAttribute('aria-pressed', tab === button);
+        });
+        projectCards.forEach(function (card) {
+          card.hidden = selectedCategory !== 'all' && card.dataset.category !== selectedCategory;
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>
