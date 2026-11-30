@@ -1,17 +1,13 @@
 const projects = {
-  project1: { title: '어린이 눈건강 지킴이 · 포스터 디자인', image: 'img/p1.jpg', tools: 'Photoshop · Illustrator', overview: '서울시 어린이 눈건강 지킴이 포스터를 재해석하여 나만의 그래픽 스타일로 리디자인한 작품입니다.' },
-  project2: { title: '자영업자 고용보험 · 카드뉴스', image: 'img/p2.jpg', tools: 'Photoshop · Illustrator · Figma', overview: '팀원들과 함께 자영업자 고용보험 제도를 분석하고, 복잡한 정책 정보를 가독성 높은 비주얼로 풀어낸 카드뉴스 팀 프로젝트입니다.' },
-  project3: { title: '치킨광고 · SNS 배너', image: 'img/p3.jpg', tools: 'Photoshop · Illustrator · Figma', overview: '치킨 브랜드 치킨닥의 아이덴티티를 살려, 소비자의 시선을 사로잡고 클릭을 유도하는 SNS 광고 배너를 팀원들과 함께 기획·제작했습니다.' },
-  project4: { title: 'SLOW JOURNEY · 영상 편집', image: 'img/p4.jpg', tools: 'Premiere Pro', overview: '해안 여행을 주제로 장면의 흐름과 색보정을 기획한 가상 영상 편집 프로젝트입니다. 아래 재생 영상은 기획 이미지와 별개의 데모 소스입니다.', video: 'https://youtube.com/shorts/9jdFBO3nPkY' },
-  project5: { title: '전기차 충전기 · 상세페이지', image: 'img/p5.jpg', tools: 'Figma', overview: '실제 기업 공모전 과제를 기반으로 진행한 프로젝트로, 전기차 충전기의 기술적 특장점과 유저 편의성을 직관적인 UI/UX로 시각화한 상세페이지 디자인입니다.' },
-  project6: { title: 'ORBIT · 모션그래픽', image: 'img/p6.jpg', tools: 'After Effects', overview: '빛나는 구와 궤도를 활용해 움직임의 흐름을 설계한 가상 모션그래픽 프로젝트입니다. 아래 영상은 별개의 Big Buck Bunny 샘플 예고편입니다.', video: 'https://youtube.com/shorts/d6EBkTlP2Jo' },
-  project7: { title: 'CGV · 웹사이트 디자인', image: 'img/p7.jpg?v=3', website: 'https://12345zxcvbasdfgqwert1-prog.github.io/rabvoh/', pdf: 'ui.pdf', tools: 'Figma · HTML/CSS', overview: 'CGV 웹사이트를 모티브로 삼아 기존 UI/UX의 아쉬운 점을 분석하고, 시네마 플랫폼에 맞추어 영화 예매와 콘텐츠 탐색이 더 편리하도록 직관적으로 재구성한 웹 디자인 프로젝트입니다.' },
-  project8: { title: '맛집 추천 앱 · UI/UX 앱 디자인', image: 'img/p8.jpg', pdf: 'app.pdf', tools: 'Figma', overview: '기존 맛집 앱들의 정보 과다 문제를 개선하기 위해 사용자 맞춤형 필터링과 직관적인 네비게이션을 도입하여, 원하는 맛집을 쉽고 빠르게 탐색할 수 있도록 설계한 UX/UI 앱 디자인입니다.' },
-  project9: { title: '녹차라떼 · 브랜드 프로모션 광고', image: 'img/p9.jpg', tools: 'Photoshop · Illustrator', overview: '녹차라떼 고유의 깊고 부드러운 풍미를 시각적으로 전달하기 위해, 싱그러운 그린 톤의 컬러 에셋과 감각적인 텍스처를 활용하여 제품의 매력을 극대화한 브랜드 프로모션 포스터입니다.' },
-  project10: { title: 'SLOW JOURNEY · 영상 편집', image: 'img/p4.jpg', tools: 'Premiere Pro', overview: '해안 여행을 주제로 장면의 흐름과 색보정을 기획한 가상 영상 편집 프로젝트입니다. 아래 재생 영상은 기획 이미지와 별개의 데모 소스입니다.', video: 'https://youtu.be/e-BZh3_rONw' },
-  project11: { title: 'SLOW JOURNEY · 영상 편집', image: 'img/p4.jpg', tools: 'Premiere Pro', overview: '해안 여행을 주제로 장면의 흐름과 색보정을 기획한 가상 영상 편집 프로젝트입니다. 아래 재생 영상은 기획 이미지와 별개의 데모 소스입니다.', video: 'https://youtube.com/shorts/N1wiXuuOrS4?feature=share' }
-
-};
+  project1: { title: '전기절약 · 포스터 디자인', image: 'img/p1.jpg', tools: 'Photoshop · Illustrator', overview: '제 19회 에너지날의 맞이하여 나만의 그래픽 스타일로 리디자인한 작품입니다.' },
+  project2: { title: '선크림 · 카드뉴스', image: 'img/p2.jpg', tools: 'Photoshop · Illustrator · Figma', overview: '팀원들과 함께 자영업자 선크림의 중요성을 분석하여 가독성 높은 비주얼로 풀어낸 카드뉴스 팀 프로젝트입니다.' },
+  project3: { title: '다담바다담 · 상세페이지', image: 'img/p3.jpg', tools: 'Photoshop · Illustrator · Figma', overview: '실제 기업 공모전 과제를 기반으로 진행한 프로젝트로 의뢰받은 내용을 바탕으로 작업한 작품입니다.' },
+  project4: { title: '고기남자 · 유튜브 프로필 배너', image: 'img/p4.jpg', tools: 'Photoshop · Illustrator · Figma', overview: '유튜버 고기남자님의 채널을 리디자인한 작품입니다.' },
+  project5: { title: '한국문화 · 모션그레픽', image: 'img/p5.jpg', tools: 'Premiere pro', overview: '한국의 문화를 알리고 싶어 만든 모션그래픽입니다',video: 'https://youtube.com/shorts/9jdFBO3nPkY' },
+  project6: { title: '치즌크래커· 모션그래픽', image: 'img/p6.jpg', tools: 'Premiere pro', overview: '교수님의 프롬프트를 내용을 기반으로 작업한 모션그래픽입니다 ', video: 'https://www.youtube.com/shorts/d6EBkTlP2Jo' },
+  project7: { title: '라보에이치 · 웹사이트 디자인', image: 'img/p7.jpg', website: 'https://12345zxcvbasdfgqwert1-prog.github.io/rabvoh/', pdf: 'ui.pdf', tools: 'Figma · HTML/CSS', overview: '라보에이치 웹사이트를 모티브로 삼아 기존 UI/UX의 아쉬운 점을 분석하고, 더 편리하도록 직관적으로 재구성한 웹 디자인 프로젝트입니다.' },
+  project8: { title: '여행추천 앱 · UI/UX 앱 디자인', image: 'img/p8.jpg', pdf: 'app.pdf', tools: 'Figma', overview: '기존 여행 앱들의 정보 과다 문제를 개선하기 위해 사용자 맞춤형 필터링을 도입하여 쉽고 빠르게 탐색할 수 있도록 설계한 UX/UI 앱 디자인입니다.' },
+}
 
 // 일반 영상, 공유 주소, 숏츠 주소에서 영상 ID를 찾습니다.
 function getYoutubeId(address) {
