@@ -5,8 +5,8 @@ const projects = {
   project4: { title: '고기남자 · 유튜브 프로필 배너', image: 'img/p4.jpg', tools: 'Photoshop · Illustrator · Figma', overview: '유튜버 고기남자님의 채널을 리디자인한 작품입니다.' },
   project5: { title: '한국문화 · 모션그레픽', image: 'img/p5.jpg', tools: 'Premiere pro', overview: '한국의 문화를 알리고 싶어 만든 모션그래픽입니다',video: 'https://youtube.com/shorts/9jdFBO3nPkY' },
   project6: { title: '치즌크래커· 모션그래픽', image: 'img/p6.jpg', tools: 'Premiere pro', overview: '교수님의 프롬프트를 내용을 기반으로 작업한 모션그래픽입니다 ', video: 'https://www.youtube.com/shorts/d6EBkTlP2Jo' },
-  project7: { title: '라보에이치 · 웹사이트 디자인', image: 'img/p7.jpg', website: 'https://12345zxcvbasdfgqwert1-prog.github.io/rabvoh/', pdf: 'ui.pdf', tools: 'Figma · HTML/CSS', overview: '라보에이치 웹사이트를 모티브로 삼아 기존 UI/UX의 아쉬운 점을 분석하고, 더 편리하도록 직관적으로 재구성한 웹 디자인 프로젝트입니다.' },
-  project8: { title: '여행추천 앱 · UI/UX 앱 디자인', image: 'img/p8.jpg', pdf: 'app.pdf', tools: 'Figma', overview: '기존 여행 앱들의 정보 과다 문제를 개선하기 위해 사용자 맞춤형 필터링을 도입하여 쉽고 빠르게 탐색할 수 있도록 설계한 UX/UI 앱 디자인입니다.' },
+  project7: { title: '라보에이치 · 웹사이트 디자인', image: 'img/p7.jpg', website: 'https://12345zxcvbasdfgqwert1-prog.github.io/rabvoh/', pdf: 'ui.pdf', tools: 'Figma · HTML/CSS', overview: '기존 웹사이트의 디자인과 사용자 이용 패턴을 분석하여 직관적이고 편리한 사용자 경험을 제공할 수 있도록 설계한 웹 디자인 프로젝트입니다' },
+  project8: { title: '여행추천 앱 · UI/UX 앱 디자인', image: 'img/p8.jpg', pdf: 'app.pdf', tools: 'Figma', overview: '복잡한 여행 정보는 줄이고 사용자 중심의 편리한 여행 경험을 제공하는 UX/UI 디자인입니다.' },
 }
 
 // 일반 영상, 공유 주소, 숏츠 주소에서 영상 ID를 찾습니다.
